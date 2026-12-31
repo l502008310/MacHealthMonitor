@@ -1,0 +1,335 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA2C00000000000000000016 /* MacHealthMonitorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2C00000000000000000011 /* MacHealthMonitorApp.swift */; };
+		AA2C00000000000000000017 /* MonitorModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2C00000000000000000012 /* MonitorModel.swift */; };
+		AA2C00000000000000000018 /* SystemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2C00000000000000000013 /* SystemView.swift */; };
+		AA2C00000000000000000019 /* TrendView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2C00000000000000000014 /* TrendView.swift */; };
+		AA2C00000000000000000032 /* FloatingPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2C00000000000000000028 /* FloatingPanel.swift */; };
+		AA2C00000000000000000033 /* Lifecycle.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2C00000000000000000029 /* Lifecycle.swift */; };
+		AA2C00000000000000000034 /* MenuBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2C0000000000000000002A /* MenuBar.swift */; };
+		AA2C00000000000000000035 /* MenuBarPopover.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2C0000000000000000002B /* MenuBarPopover.swift */; };
+		AA2C00000000000000000036 /* SensorCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2C0000000000000000002C /* SensorCatalog.swift */; };
+		AA2C00000000000000000037 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2C0000000000000000002D /* SettingsView.swift */; };
+		AA2C00000000000000000038 /* FanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2C0000000000000000002E /* FanView.swift */; };
+		AA2C00000000000000000039 /* ThermalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2C0000000000000000002F /* ThermalView.swift */; };
+		AA2C00000000000000000044 /* MonitorStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2C0000000000000000003F /* MonitorStyle.swift */; };
+		AA2C00000000000000000045 /* MonitorSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2C00000000000000000040 /* MonitorSection.swift */; };
+		AA2C00000000000000000046 /* MonitorMetricRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2C00000000000000000041 /* MonitorMetricRow.swift */; };
+		AA2C00000000000000000047 /* MonitorProgressBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2C00000000000000000042 /* MonitorProgressBar.swift */; };
+		AA2C0000000000000000004A /* MonitorSegmentedTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2C00000000000000000049 /* MonitorSegmentedTab.swift */; };
+		AA2C00000000000000000061 /* CompactSystemPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2C00000000000000000060 /* CompactSystemPanel.swift */; };
+		AA2C00000000000000000063 /* CompactThermalPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2C00000000000000000062 /* CompactThermalPanel.swift */; };
+		AA2C00000000000000000065 /* CompactSections.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2C00000000000000000064 /* CompactSections.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA2C00000000000000000007 /* MacHealthMonitor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MacHealthMonitor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA2C00000000000000000011 /* MacHealthMonitorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacHealthMonitorApp.swift; sourceTree = "<group>"; };
+		AA2C00000000000000000012 /* MonitorModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorModel.swift; sourceTree = "<group>"; };
+		AA2C00000000000000000013 /* SystemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemView.swift; sourceTree = "<group>"; };
+		AA2C00000000000000000014 /* TrendView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendView.swift; sourceTree = "<group>"; };
+		AA2C00000000000000000060 /* CompactSystemPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompactSystemPanel.swift; sourceTree = "<group>"; };
+		AA2C00000000000000000062 /* CompactThermalPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompactThermalPanel.swift; sourceTree = "<group>"; };
+		AA2C00000000000000000064 /* CompactSections.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompactSections.swift; sourceTree = "<group>"; };
+		AA2C00000000000000000028 /* FloatingPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingPanel.swift; sourceTree = "<group>"; };
+		AA2C00000000000000000029 /* Lifecycle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lifecycle.swift; sourceTree = "<group>"; };
+		AA2C0000000000000000002A /* MenuBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBar.swift; sourceTree = "<group>"; };
+		AA2C0000000000000000002B /* MenuBarPopover.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarPopover.swift; sourceTree = "<group>"; };
+		AA2C0000000000000000002C /* SensorCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensorCatalog.swift; sourceTree = "<group>"; };
+		AA2C0000000000000000002D /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		AA2C0000000000000000002E /* FanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FanView.swift; sourceTree = "<group>"; };
+		AA2C0000000000000000002F /* ThermalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThermalView.swift; sourceTree = "<group>"; };
+		AA2C0000000000000000003F /* MonitorStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorStyle.swift; sourceTree = "<group>"; };
+		AA2C00000000000000000040 /* MonitorSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorSection.swift; sourceTree = "<group>"; };
+		AA2C00000000000000000041 /* MonitorMetricRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorMetricRow.swift; sourceTree = "<group>"; };
+		AA2C00000000000000000042 /* MonitorProgressBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorProgressBar.swift; sourceTree = "<group>"; };
+		AA2C00000000000000000049 /* MonitorSegmentedTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorSegmentedTab.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA2C0000000000000000000C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA2C00000000000000000003 = {
+			isa = PBXGroup;
+			children = (
+				AA2C00000000000000000005 /* App */,
+				AA2C00000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA2C00000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA2C00000000000000000007 /* MacHealthMonitor.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA2C00000000000000000005 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AA2C00000000000000000011 /* MacHealthMonitorApp.swift */,
+				AA2C00000000000000000012 /* MonitorModel.swift */,
+				AA2C00000000000000000028 /* FloatingPanel.swift */,
+				AA2C00000000000000000029 /* Lifecycle.swift */,
+				AA2C0000000000000000002A /* MenuBar.swift */,
+				AA2C0000000000000000002B /* MenuBarPopover.swift */,
+				AA2C0000000000000000002C /* SensorCatalog.swift */,
+				AA2C0000000000000000002D /* SettingsView.swift */,
+				AA2C0000000000000000003C /* Thermal */,
+				AA2C0000000000000000003D /* System */,
+				AA2C0000000000000000003E /* UI */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AA2C0000000000000000003C /* Thermal */ = {
+			isa = PBXGroup;
+			children = (
+				AA2C0000000000000000002E /* FanView.swift */,
+				AA2C0000000000000000002F /* ThermalView.swift */,
+			);
+			path = Thermal;
+			sourceTree = "<group>";
+		};
+		AA2C0000000000000000003D /* System */ = {
+			isa = PBXGroup;
+			children = (
+				AA2C00000000000000000013 /* SystemView.swift */,
+				AA2C00000000000000000014 /* TrendView.swift */,
+				AA2C00000000000000000060 /* CompactSystemPanel.swift */,
+				AA2C00000000000000000062 /* CompactThermalPanel.swift */,
+				AA2C00000000000000000064 /* CompactSections.swift */,
+			);
+			path = System;
+			sourceTree = "<group>";
+		};
+		AA2C0000000000000000003E /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				AA2C0000000000000000003F /* MonitorStyle.swift */,
+				AA2C00000000000000000040 /* MonitorSection.swift */,
+				AA2C00000000000000000041 /* MonitorMetricRow.swift */,
+				AA2C00000000000000000042 /* MonitorProgressBar.swift */,
+				AA2C00000000000000000049 /* MonitorSegmentedTab.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA2C00000000000000000009 /* MacHealthMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA2C0000000000000000001E /* Build configuration list for PBXNativeTarget "MacHealthMonitor" */;
+			buildPhases = (
+				AA2C0000000000000000000B /* Sources */,
+				AA2C0000000000000000000C /* Frameworks */,
+				AA2C0000000000000000000D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MacHealthMonitor;
+			packageProductDependencies = (
+				AA2C00000000000000000025 /* MonitorKit */,
+			);
+			productName = MacHealthMonitor;
+			productReference = AA2C00000000000000000007 /* MacHealthMonitor.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA2C00000000000000000002 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					AA2C00000000000000000009 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = AA2C0000000000000000001B /* Build configuration list for PBXProject "MacHealthMonitor" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA2C00000000000000000003;
+			packageReferences = (
+				AA2C00000000000000000024 /* XCLocalSwiftPackageReference ".." */,
+			);
+			productRefGroup = AA2C00000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA2C00000000000000000009 /* MacHealthMonitor */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA2C0000000000000000000D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA2C0000000000000000000B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA2C00000000000000000016 /* MacHealthMonitorApp.swift in Sources */,
+				AA2C00000000000000000017 /* MonitorModel.swift in Sources */,
+				AA2C00000000000000000018 /* SystemView.swift in Sources */,
+				AA2C00000000000000000019 /* TrendView.swift in Sources */,
+				AA2C00000000000000000032 /* FloatingPanel.swift in Sources */,
+				AA2C00000000000000000033 /* Lifecycle.swift in Sources */,
+				AA2C00000000000000000034 /* MenuBar.swift in Sources */,
+				AA2C00000000000000000035 /* MenuBarPopover.swift in Sources */,
+				AA2C00000000000000000036 /* SensorCatalog.swift in Sources */,
+				AA2C00000000000000000037 /* SettingsView.swift in Sources */,
+				AA2C00000000000000000038 /* FanView.swift in Sources */,
+				AA2C00000000000000000039 /* ThermalView.swift in Sources */,
+				AA2C00000000000000000044 /* MonitorStyle.swift in Sources */,
+				AA2C00000000000000000045 /* MonitorSection.swift in Sources */,
+				AA2C00000000000000000046 /* MonitorMetricRow.swift in Sources */,
+				AA2C00000000000000000047 /* MonitorProgressBar.swift in Sources */,
+				AA2C0000000000000000004A /* MonitorSegmentedTab.swift in Sources */,
+				AA2C00000000000000000061 /* CompactSystemPanel.swift in Sources */,
+				AA2C00000000000000000063 /* CompactThermalPanel.swift in Sources */,
+				AA2C00000000000000000065 /* CompactSections.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA2C0000000000000000001C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AA2C0000000000000000001D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		AA2C0000000000000000001F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = local.machealthmonitor.MacHealthMonitor;
+				PRODUCT_NAME = MacHealthMonitor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		AA2C00000000000000000020 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = local.machealthmonitor.MacHealthMonitor;
+				PRODUCT_NAME = MacHealthMonitor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA2C0000000000000000001B /* Build configuration list for PBXProject "MacHealthMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA2C0000000000000000001C /* Debug */,
+				AA2C0000000000000000001D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA2C0000000000000000001E /* Build configuration list for PBXNativeTarget "MacHealthMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA2C0000000000000000001F /* Debug */,
+				AA2C00000000000000000020 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		AA2C00000000000000000024 /* XCLocalSwiftPackageReference ".." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "..";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AA2C00000000000000000025 /* MonitorKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA2C00000000000000000024 /* XCLocalSwiftPackageReference ".." */;
+			productName = MonitorKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = AA2C00000000000000000002 /* Project object */;
+}
